@@ -1,0 +1,39 @@
+Без mpi: Solved in 38 iterations.
+	Execution time: 31.1864 seconds.
+mpi_var1:
+	1 ядро:
+		Solved in 38 iterations.
+		Time elapsed: 29.6887 sec.
+	2 ядра:
+		Solved in 38 iterations.
+		Time elapsed: 16.9288 sec.
+	4 ядра:
+		Solved in 38 iterations.
+		Time elapsed: 11.1262 sec.
+	8 ядер:	
+		Solved in 38 iterations.
+		Time elapsed: 8.7074 sec.
+
+	16 ядер:
+		Solved in 38 iterations.
+		Time elapsed: 5.3412 sec.
+
+mpi_var2:
+	1 ядро:
+		Solved in 38 iterations.
+		Time: 35.8859 s
+
+	2 ядра:
+		Solved in 38 iterations.
+		Time: 16.1600 s
+	4 ядра:
+		Solved in 38 iterations.
+		Time: 10.0268 s
+	8 ядер:
+		Solved in 38 iterations.
+		Time: 7.8571 s
+	16 ядер:
+		Solved in 38 iterations.
+		Time: 5.3207 s
+                           
+
